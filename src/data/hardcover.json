@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-11-10T11:28:05.930Z",
+  "fetchedAt": "2026-12-01T21:42:03.430Z",
   "reading": [
     {
       "slug": "tell-tale-short-stories",
       "title": "Tell Tale: Short Stories",
       "author": "Jeffrey Archer",
       "pages": 288,
-      "page": 46,
-      "progress": 16,
+      "page": 48,
+      "progress": 17,
       "since": "august",
       "rating": null,
-      "updatedAt": "2026-11-09T17:28:09.658481+00:00",
+      "updatedAt": "2026-12-01T04:58:51.921908+00:00",
       "cover": "/covers/tell-tale-short-stories.jpg",
       "casing": "#574730"
     },
@@ -29,6 +29,19 @@
     }
   ],
   "finished": [
+    {
+      "slug": "ikigai",
+      "title": "Ikigai: The Japanese Secret to a Long and Happy Life",
+      "author": "Heather Cleary",
+      "pages": 208,
+      "page": null,
+      "progress": null,
+      "since": null,
+      "rating": 4,
+      "updatedAt": "2026-11-30T23:15:15.336137+00:00",
+      "cover": "/covers/ikigai.jpg",
+      "casing": "#69898f"
+    },
     {
       "slug": "the-decision-book",
       "title": "The Decision Book: Fifty Models for Strategic Thinking",
@@ -106,19 +119,6 @@
       "updatedAt": "2026-08-06T18:23:45.558724+00:00",
       "cover": "/covers/atomic-habits.jpg",
       "casing": "#858075"
-    },
-    {
-      "slug": "ikigai",
-      "title": "Ikigai: The Japanese secret to a long and happy life",
-      "author": "Francesc Miralles",
-      "pages": 220,
-      "page": null,
-      "progress": null,
-      "since": null,
-      "rating": 4,
-      "updatedAt": "2026-08-06T18:23:45.541099+00:00",
-      "cover": "/covers/ikigai.jpg",
-      "casing": "#69898f"
     },
     {
       "slug": "show-your-work",
